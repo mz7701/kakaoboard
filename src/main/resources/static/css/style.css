@@ -1,0 +1,12 @@
+body { font-family: Arial; background:#f9f9f9; text-align:center; }
+.container{ margin-top:100px; }
+.kakao-btn{
+    display:inline-block; background:#F7E600; color:#3C1E1E;
+    padding:15px 30px; border-radius:5px; text-decoration:none;
+    font-weight:bold; font-size:18px;
+}
+.kakao-btn:hover{ background:#FFEB3B; }
+table{ margin:0 auto; border-collapse:collapse; width:70%; }
+th, td{ border:1px solid #ccc; padding:10px; }
+th{ background:#eee; }
+a{ text-decoration:none; color:#333; }
